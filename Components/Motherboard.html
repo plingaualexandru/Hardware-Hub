@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="../styles/colors.css">
     <link rel="stylesheet" href="../styles/fonts.css">
-    <link rel="stylesheet" href="../MainStyle.css">
+    <link rel="stylesheet" href="../main/MainStyle.css">
     <link rel="stylesheet" href="component.css">
     <link rel="stylesheet" href="../styles/mobile.css">
     <link rel="stylesheet"
@@ -18,15 +18,15 @@
 
     <nav>
         <div class="logo">
-            <img src="../images/viber_image_2026-10-20_21-15-32-485.png" alt="Logo" class="logo-image">
+            <img src="/images/viber_image_2026-10-20_21-15-32-485.png" alt="Logo" class="logo-image">
             <h3>Hardware Hub</h3>
         </div>
         <div class="nav-links">
             <ul class="nav-list">
-                <li><a href="../index.html">Home</a></li>
-                <li><a href="../index.html#ComponentsLINK" class="active">Components</a></li>
-                <li><a href="../Facts.html">Facts</a></li>
-                <li><a href="../Recommendations.html">Recommend</a></li>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#ComponentsLINK" class="active">Components</a></li>
+                <li><a href="Facts.html">Facts</a></li>
+                <li><a href="Recommendations.html">Recommend</a></li>
             </ul>
         </div>
         <div class="nav-icons">
@@ -40,51 +40,131 @@
 
     <section id="The-Main-Page">
 
-        <div class="page-box page-head">
-            <div class="page-head-text">
-            <a class="back-link" href="../index.html#ComponentsLINK">&larr; All components</a>
+        <div class="page-box">
+            <a class="back-link" href="index.html#ComponentsLINK">&larr; All components</a>
             <h1 class="page-title">Motherboard</h1>
             <p class="page-sub">The backbone that connects everything</p>
-            <p class="toc"><a href="#what">What it is</a><a href="#look">What to look for</a><a href="#picks">Models</a><a href="#market">Market</a><a href="#tips">Tips</a><a href="#faq">FAQ</a><a href="#sources">Sources</a></p>
-        </div>
-            <img class="page-hero" src="../ComponentsImage/MotherBoard.png" alt="Motherboard">
+            <p class="toc"><a href="#what">What it is</a><a href="#look">What to look for</a><a
+                    href="#picks">Models</a><a href="#market">Market</a><a href="#tips">Tips</a><a href="#faq">FAQ</a><a
+                    href="#sources">Sources</a></p>
         </div>
 
         <div class="page-box" id="what">
             <h2>What it is</h2>
-            <p>The motherboard connects all the parts. It does not add FPS, but it decides which CPU and memory you can use and how well you can upgrade later.</p>
+            <p>The motherboard connects all the parts. It does not add FPS, but it decides which CPU and memory you can
+                use and how well you can upgrade later.</p>
         </div>
 
         <div class="page-box" id="look">
             <h2>What to look for</h2>
-            <ul><li>Choose the CPU first, then the board. AMD Ryzen uses AM5 boards (chipsets B650, B850, X870, X870E). Intel Core Ultra 200S uses LGA 1851 boards (B860, Z890).</li><li>For most gaming PCs a mid-range board is enough: MSI MAG B850 Tomahawk Max WiFi on AMD, MSI MAG Z890 Tomahawk WiFi or B860 Tomahawk WiFi on Intel.</li><li>On Intel, only Z890 boards allow CPU overclocking. B860 is fine if you do not overclock.</li><li>Boards cost from about $90 up to $900 - $1,200 for flagships. The expensive ones add features, not gaming speed.</li></ul>
+            <ul>
+                <li>Choose the CPU first, then the board. AMD Ryzen uses AM5 boards (chipsets B650, B850, X870, X870E).
+                    Intel Core Ultra 200S uses LGA 1851 boards (B860, Z890).</li>
+                <li>For most gaming PCs a mid-range board is enough: MSI MAG B850 Tomahawk Max WiFi on AMD, MSI MAG Z890
+                    Tomahawk WiFi or B860 Tomahawk WiFi on Intel.</li>
+                <li>On Intel, only Z890 boards allow CPU overclocking. B860 is fine if you do not overclock.</li>
+                <li>Boards cost from about $90 up to $900 - $1,200 for flagships. The expensive ones add features, not
+                    gaming speed.</li>
+            </ul>
         </div>
 
         <div class="page-box" id="picks">
             <h2>Recommended models by price class</h2>
-            <div class="price-grid"><div class="price-card"><h3>Low-end</h3><p class="price">about $90 - $200</p><ul><li><b>ASUS TUF Gaming B650-Plus WiFi</b> - budget AM5. Reviewers' budget pick for Ryzen.</li><li><b>ASRock B860 Steel Legend WiFi</b> - budget Intel. Cheap way into Core Ultra 200S.</li><li><b>ASUS Prime Z890-P</b> - about $200. Budget Z890 board for unlocked Intel chips.</li></ul></div><div class="price-card"><h3>Mid-range</h3><p class="price">about $230 - $290</p><ul><li><b>MSI MAG B850 Tomahawk Max WiFi II</b> - $259.99. Best B850 value, two PCIe 5.0 SSD slots, Wi-Fi 7.</li><li><b>MSI MAG B860 Tomahawk WiFi</b> - about $227. Best value Intel board.</li><li><b>ASRock X870E Challenger WiFi</b> - $289.99. Entry to the X870E class.</li></ul></div><div class="price-card"><h3>High-end</h3><p class="price">about $300 - $600+</p><ul><li><b>MSI MAG X870 Tomahawk WiFi</b> - best X870 value. Often named the best AM5 board for Ryzen 9000.</li><li><b>Gigabyte X870E Aero X3D Wood</b> - $499.99. Premium AMD board with dual 5 GbE.</li><li><b>ASUS ROG Strix X870E-E Gaming WiFi7 Neo</b> - $599.99. Premium board for 9950X3D builds.</li></ul></div></div><p class="note">Approximate US prices from the sources below (late 2026). They change fast.</p>
+            <div class="price-grid">
+                <div class="price-card">
+                    <h3>Low-end</h3>
+                    <p class="price">about $90 - $200</p>
+                    <ul>
+                        <li><b>ASUS TUF Gaming B650-Plus WiFi</b> - budget AM5. Reviewers' budget pick for Ryzen.</li>
+                        <li><b>ASRock B860 Steel Legend WiFi</b> - budget Intel. Cheap way into Core Ultra 200S.</li>
+                        <li><b>ASUS Prime Z890-P</b> - about $200. Budget Z890 board for unlocked Intel chips.</li>
+                    </ul>
+                </div>
+                <div class="price-card">
+                    <h3>Mid-range</h3>
+                    <p class="price">about $230 - $290</p>
+                    <ul>
+                        <li><b>MSI MAG B850 Tomahawk Max WiFi II</b> - $259.99. Best B850 value, two PCIe 5.0 SSD slots,
+                            Wi-Fi 7.</li>
+                        <li><b>MSI MAG B860 Tomahawk WiFi</b> - about $227. Best value Intel board.</li>
+                        <li><b>ASRock X870E Challenger WiFi</b> - $289.99. Entry to the X870E class.</li>
+                    </ul>
+                </div>
+                <div class="price-card">
+                    <h3>High-end</h3>
+                    <p class="price">about $300 - $600+</p>
+                    <ul>
+                        <li><b>MSI MAG X870 Tomahawk WiFi</b> - best X870 value. Often named the best AM5 board for
+                            Ryzen 9000.</li>
+                        <li><b>Gigabyte X870E Aero X3D Wood</b> - $499.99. Premium AMD board with dual 5 GbE.</li>
+                        <li><b>ASUS ROG Strix X870E-E Gaming WiFi7 Neo</b> - $599.99. Premium board for 9950X3D builds.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <p class="note">Approximate US prices from the sources below (late 2026). They change fast.</p>
         </div>
 
         <div class="page-box" id="market">
             <h2>Market situation, December 2026</h2>
-            <p>Boards are not hit by the memory shortage as hard as RAM, SSDs and graphics cards, but deals still help: the ASUS TUF Gaming X870-Plus WiFi dropped to $198 from $279.99. Buy only the features you will use and put the saved money into the graphics card.</p>
+            <p>Boards are not hit by the memory shortage as hard as RAM, SSDs and graphics cards, but deals still help:
+                the ASUS TUF Gaming X870-Plus WiFi dropped to $198 from $279.99. Buy only the features you will use and
+                put the saved money into the graphics card.</p>
         </div>
 
         <div class="page-box" id="tips">
             <div class="two-col">
-                <div><h2>Buying tips</h2><ul><li>Check the CPU socket and the DDR5 requirement before buying.</li><li>A B850 board is enough for almost every gaming build.</li><li>Wi-Fi is built into most mid-range boards, so no extra adapter is needed.</li></ul></div>
-                <div><h2>Common mistakes</h2><ul><li>Paying for an X870E flagship with a mid-range CPU.</li><li>Buying a board with the wrong socket for your CPU.</li><li>Expecting a more expensive board to give more FPS.</li></ul></div>
+                <div>
+                    <h2>Buying tips</h2>
+                    <ul>
+                        <li>Check the CPU socket and the DDR5 requirement before buying.</li>
+                        <li>A B850 board is enough for almost every gaming build.</li>
+                        <li>Wi-Fi is built into most mid-range boards, so no extra adapter is needed.</li>
+                    </ul>
+                </div>
+                <div>
+                    <h2>Common mistakes</h2>
+                    <ul>
+                        <li>Paying for an X870E flagship with a mid-range CPU.</li>
+                        <li>Buying a board with the wrong socket for your CPU.</li>
+                        <li>Expecting a more expensive board to give more FPS.</li>
+                    </ul>
+                </div>
             </div>
         </div>
 
         <div class="page-box" id="faq">
             <h2>Frequently asked questions</h2>
-            <details><summary>Does a better motherboard give more FPS?</summary><p>No. It affects features and upgrade options, not game speed.</p></details><details><summary>B850 or X870?</summary><p>B850 is enough for most people. X870 and X870E add extra USB4 and PCIe lanes.</p></details><details><summary>AMD or Intel platform?</summary><p>AMD's AM5 is expected to get more CPU generations, so it is the safer long-term choice.</p></details>
+            <details>
+                <summary>Does a better motherboard give more FPS?</summary>
+                <p>No. It affects features and upgrade options, not game speed.</p>
+            </details>
+            <details>
+                <summary>B850 or X870?</summary>
+                <p>B850 is enough for most people. X870 and X870E add extra USB4 and PCIe lanes.</p>
+            </details>
+            <details>
+                <summary>AMD or Intel platform?</summary>
+                <p>AMD's AM5 is expected to get more CPU generations, so it is the safer long-term choice.</p>
+            </details>
         </div>
 
         <div class="page-box" id="sources">
             <h2>Sources</h2>
-            <ul class="sources"><li><a href="https://www.tomshardware.com/best-picks/best-motherboards" target="_blank" rel="noopener">Tom's Hardware - best motherboards 2026</a></li><li><a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/motherboard-buying-advice-for-the-pc-building-apocalypse-our-benchmarks-and-years-of-testing-shows-you-where-to-save-and-when-to-spend" target="_blank" rel="noopener">Tom's Hardware - motherboard buying advice</a></li><li><a href="https://techguided.com/best-motherboards/" target="_blank" rel="noopener">Tech Guided - best gaming motherboards 2026</a></li><li><a href="https://techrepublic.com/article/news-best-am5-motherboards-ryzen-9000-2026/" target="_blank" rel="noopener">TechRepublic - best AM5 motherboards 2026</a></li><li><a href="https://www.pcgamer.com/hardware/motherboards/gigabytes-latest-intel-motherboard-is-a-little-bit-sideways-and-its-all-about-reaching-10-400-mt-s-with-a-megabucks-dram-kit/" target="_blank" rel="noopener">PC Gamer - best gaming motherboard 2026</a></li><li><a href="https://www.tomshardware.com/pc-components/motherboards/best-motherboard-deals-intel-and-amd" target="_blank" rel="noopener">Tom's Hardware - motherboard deals</a></li></ul>
+            <ul class="sources">
+                <li><a href="https://www.tomshardware.com/best-picks/best-motherboards" target="_blank"
+                        rel="noopener">Tom's Hardware - best motherboards 2026</a></li>
+                <li><a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/motherboard-buying-advice-for-the-pc-building-apocalypse-our-benchmarks-and-years-of-testing-shows-you-where-to-save-and-when-to-spend"
+                        target="_blank" rel="noopener">Tom's Hardware - motherboard buying advice</a></li>
+                <li><a href="https://techguided.com/best-motherboards/" target="_blank" rel="noopener">Tech Guided -
+                        best gaming motherboards 2026</a></li>
+                <li><a href="https://techrepublic.com/article/news-best-am5-motherboards-ryzen-9000-2026/"
+                        target="_blank" rel="noopener">TechRepublic - best AM5 motherboards 2026</a></li>
+                <li><a href="https://www.pcgamer.com/hardware/motherboards/gigabytes-latest-intel-motherboard-is-a-little-bit-sideways-and-its-all-about-reaching-10-400-mt-s-with-a-megabucks-dram-kit/"
+                        target="_blank" rel="noopener">PC Gamer - best gaming motherboard 2026</a></li>
+                <li><a href="https://www.tomshardware.com/pc-components/motherboards/best-motherboard-deals-intel-and-amd"
+                        target="_blank" rel="noopener">Tom's Hardware - motherboard deals</a></li>
+            </ul>
         </div>
 
         <div class="page-links"><span></span><a class="GetStartedButton" href="CPU.html">CPU &rarr;</a></div>
@@ -95,7 +175,7 @@
         <div class="footer-inner">
             <div class="footer-brand">
                 <div class="footer-logo">
-                    <img src="../images/viber_image_2026-10-20_21-15-32-485.png" alt="Logo" class="footer-logo-img">
+                    <img src="/images/viber_image_2026-10-20_21-15-32-485.png" alt="Logo" class="footer-logo-img">
                     <h3>Hardware Hub</h3>
                 </div>
                 <p>Honest recommendations, options for every budget and simple explanations.</p>
@@ -103,15 +183,21 @@
             <div class="footer-col">
                 <h4>Pages</h4>
                 <ul>
-                    <li><a href="../index.html">Home</a></li>
-                    <li><a href="../index.html#ComponentsLINK">Components</a></li>
-                    <li><a href="../Facts.html">Facts</a></li>
-                    <li><a href="../Recommendations.html">Recommend</a></li>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#ComponentsLINK">Components</a></li>
+                    <li><a href="Facts.html">Facts</a></li>
+                    <li><a href="Recommendations.html">Recommend</a></li>
                 </ul>
             </div>
             <div class="footer-col">
                 <h4>Components</h4>
-                <ul><li><a href="Motherboard.html">Motherboard</a></li><li><a href="CPU.html">CPU</a></li><li><a href="GPU.html">GPU</a></li><li><a href="RAM.html">RAM</a></li><li><a href="Storage.html">Storage</a></li></ul>
+                <ul>
+                    <li><a href="Motherboard.html">Motherboard</a></li>
+                    <li><a href="CPU.html">CPU</a></li>
+                    <li><a href="GPU.html">GPU</a></li>
+                    <li><a href="RAM.html">RAM</a></li>
+                    <li><a href="Storage.html">Storage</a></li>
+                </ul>
             </div>
         </div>
         <div class="footer-bottom">
@@ -120,7 +206,7 @@
         </div>
     </footer>
 
-    <script src="../javaScript/theme.js"></script>
+    <script src="theme.js"></script>
 </body>
 
 </html>

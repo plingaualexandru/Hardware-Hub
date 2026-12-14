@@ -4,31 +4,6 @@
         font-size: 80%;
     }
 
-    nav {
-        padding: 4px 8px;
-    }
-
-    nav .logo img {
-        height: 28px;
-    }
-
-    nav .logo h3 {
-        font-size: 15px;
-    }
-
-    nav .nav-links a {
-        padding: 8px 6px;
-        font-size: 0.85rem;
-    }
-
-    nav .material-symbols-outlined {
-        font-size: 20px;
-    }
-
-    nav .nav-icons a {
-        padding: 8px 6px;
-    }
-
     section#The-Main-Page {
         padding: 12px 10px;
         gap: 14px;

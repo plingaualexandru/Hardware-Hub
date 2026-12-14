@@ -1,0 +1,63 @@
+/* Phone sizes. Load this file LAST, after MainStyle.css and component.css.
+   To make everything bigger or smaller on phones, change only the first number (87.5%). */
+
+@media (max-width: 600px) {
+
+    /* Everything written in rem becomes about 12% smaller */
+    html { font-size: 87.5%; }
+
+    /* Nav */
+    nav { padding: 4px 8px; }
+    nav .logo img { height: 28px; }
+    nav .logo h3 { font-size: 15px; }
+    nav .nav-links a { padding: 8px 6px; font-size: 0.85rem; }
+    nav .material-symbols-outlined { font-size: 20px; }
+    nav .nav-icons a { padding: 8px 6px; }
+
+    /* Page spacing */
+    section#The-Main-Page { padding: 12px 10px; gap: 14px; }
+    .page-box { padding: 16px; border-radius: 12px; }
+
+    /* Titles */
+    .page-title { font-size: 2rem; }
+    .page-sub { font-size: 1rem; }
+    .page-box h2 { font-size: 1.35rem; margin-bottom: 10px; }
+    .page-box p, .page-box li { line-height: 1.5; font-size: 0.95rem; }
+
+    /* Header image */
+    .page-head { gap: 10px; }
+    .page-hero { width: 100px; max-width: 40%; }
+
+    /* Table of contents: one scrollable row instead of many lines */
+    .toc { flex-wrap: nowrap; overflow-x: auto; justify-content: flex-start; padding-bottom: 6px; }
+    .toc a { flex: none; padding: 5px 10px; font-size: 0.8rem; }
+
+    /* Cards */
+    .spec-grid, .price-grid { grid-template-columns: 1fr; gap: 10px; }
+    .spec, .price-card { padding: 12px; }
+    .spec h3, .price-card h3 { font-size: 1rem; }
+    .spec p, .price-card p, .price-card li { font-size: 0.9rem; }
+    .price-card .price { font-size: 1.05rem; }
+    .card-img { height: 120px; }
+
+    /* FAQ and buttons */
+    details { padding: 10px 12px; }
+    summary { font-size: 0.95rem; }
+    .page-links .GetStartedButton { font-size: 15px; padding: 10px 16px; }
+
+    /* Home page */
+    .hero-box { padding: 16px 12px; }
+    #MainTitle { font-size: 2rem; }
+    #Subtitle { font-size: 0.95rem; }
+    .Choosing { font-size: 1.3rem !important; }
+    .Choose { font-size: 0.95rem; }
+    .ComponentsTitle { font-size: 1.4rem; }
+    .ComponentItem { font-size: 0.95rem; }
+    .ComponentItem img { width: 70px; height: 70px; }
+
+    /* Footer */
+    .site-footer { font-size: 0.85rem; margin-top: 30px; }
+    .footer-inner { padding: 24px 14px 12px; gap: 18px; }
+    .footer-logo h3 { font-size: 1.1rem; }
+    .footer-bottom p { font-size: 0.75rem; }
+}

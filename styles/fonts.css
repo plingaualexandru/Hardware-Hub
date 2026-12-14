@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Poppins:wght@400;700&family=Orbitron:wght@700&family=Roboto:wght@400;700&family=Playfair+Display:wght@700&family=Lato:wght@400;700&family=Space+Grotesk:wght@400;700&family=JetBrains+Mono:wght@400;700&display=swap');
+
+:root {
+    --font-title: 'Arial', sans-serif;
+    --font-body: 'Arial', sans-serif;
+}
+
+[data-font="modern"] {
+    --font-title: 'Poppins', sans-serif;
+    --font-body: 'Inter', sans-serif;
+}
+
+[data-font="tech"] {
+    --font-title: 'Orbitron', sans-serif;
+    --font-body: 'Roboto', sans-serif;
+}
+
+[data-font="elegant"] {
+    --font-title: 'Playfair Display', serif;
+    --font-body: 'Lato', sans-serif;
+}
+
+[data-font="geometric"] {
+    --font-title: 'Space Grotesk', sans-serif;
+    --font-body: 'Space Grotesk', sans-serif;
+}
+
+[data-font="mono"] {
+    --font-title: 'JetBrains Mono', monospace;
+    --font-body: 'JetBrains Mono', monospace;
+}

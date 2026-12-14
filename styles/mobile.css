@@ -1,10 +1,7 @@
-/* Phone sizes. Load this file LAST, after MainStyle.css and component.css.
-   To make everything bigger or smaller on phones, change only the first number (87.5%). */
-
 @media (max-width: 600px) {
 
     html {
-        font-size: 70%;
+        font-size: 80%;
     }
 
     nav {
@@ -70,12 +67,10 @@
         max-width: 40%;
     }
 
-    /* Section buttons (What it is, Models...): hidden on phones */
     .toc {
         display: none;
     }
 
-    /* Cards */
     .spec-grid,
     .price-grid {
         grid-template-columns: 1fr;
@@ -106,7 +101,6 @@
         height: 120px;
     }
 
-    /* FAQ and buttons */
     details {
         padding: 10px 12px;
     }
@@ -120,7 +114,6 @@
         padding: 10px 16px;
     }
 
-    /* Home page */
     .hero-box {
         padding: 16px 12px;
     }
@@ -154,7 +147,6 @@
         height: 70px;
     }
 
-    /* Footer */
     .site-footer {
         font-size: 0.85rem;
         margin-top: 30px;

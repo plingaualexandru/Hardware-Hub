@@ -208,3 +208,21 @@
         order: 1;
     }
 }
+/* Phones: no transitions or animations */
+@media (max-width: 600px) {
+    *,
+    *::before,
+    *::after {
+        transition: none !important;
+        animation: none !important;
+    }
+
+    html { scroll-behavior: auto; }
+
+    /* Cards on the Components page do not jump when tapped */
+    .comp-card:hover,
+    .comp-card:focus-visible {
+        transform: none;
+        box-shadow: none;
+    }
+}
